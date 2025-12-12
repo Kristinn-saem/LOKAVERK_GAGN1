@@ -1,0 +1,2 @@
+# LOKAVERK_GAGN1
+Lokaverkefni GAGN1QU05
